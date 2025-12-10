@@ -1,0 +1,30 @@
+Console.WriteLine("Hello My Name Is Gustavo, Buuuut You can Call me Gus, What is Your Name?");
+string UserName = Console.ReadLine();
+Console.WriteLine("Hello " + UserName + " Welcome to My Minigame");
+Console.WriteLine("Today You are Going to Encounter 5 Doors, And Inside Those 5 Doors there is a possible chance that you might find death, or an escape, Maybe");
+String UserInput = Console.ReadLine();
+Console.WriteLine("First Don't " + UserInput + " ME I am Not Ur Chacha Bitch");
+Console.WriteLine("Now choose Your door");
+
+while (true)
+{
+int door = Convert.ToInt32(Console.ReadLine());
+
+if (door == 1) 
+    Console.WriteLine("You are Dead");
+    
+if (door == 2) 
+    Console.WriteLine("You Got yoinked by a spider and died");
+
+if (door == 3)
+    Console.WriteLine("What are you doing -_-'");
+
+if (door == 4)
+ {   
+    Console.WriteLine("You are Right ig");
+        break;
+ }
+
+if (door == 5)
+    Console.WriteLine("The Cake was A Lie, get caked up (dead)");
+}
